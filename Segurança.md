@@ -1,28 +1,40 @@
-# Segurança e Verificação - REBELDE ($RBD) 🛡️
+# Segurança e Verificação — REBELDE ($RBD) 🛡️
 
-A segurança dos detentores de **REBELDE ($RBD)** e a transparência absoluta do código são os pilares fundamentais deste projeto. Este documento detalha as medidas de segurança implementadas no contrato inteligente e o estado da sua verificação na blockchain.
+A segurança dos detentores de **REBELDE ($RBD)** e a transparência do código são pilares fundamentais deste projeto. Este documento detalha as medidas implementadas no contrato inteligente e o status da sua verificação na blockchain.
 
-## 1. Verificação do Contrato (Contract Verification)
-O contrato inteligente da $RBD foi totalmente verificado e publicado na BNB Smart Chain (BSC). Isto significa que o código-fonte legível por humanos corresponde exatamente ao *bytecode* em execução na blockchain, permitindo que qualquer pessoa audite o seu funcionamento.
+---
 
-* **Endereço do Contrato:** `0x09fe4c3C8c82DD03aD8166B456d1f573EAb894F6`
-* **Status no BscScan:** ✅ Verificado (Matching Bytecode and ABI)
-* **Link para Auditoria Pública:** [BscScan - Código do Contrato](https://bscscan.com/address/0x09fe4c3C8c82DD03aD8166B456d1f573EAb894F6#code)
+## 1. Verificação do Contrato
+O contrato inteligente da **$RBD** está publicado e verificado na **BNB Smart Chain (BSC)**. Isso garante que o código-fonte legível por humanos corresponde exatamente ao bytecode em execução na blockchain, permitindo auditoria pública por qualquer pessoa.
 
-## 2. Recursos de Segurança do Código (Security Features)
-O código foi desenvolvido seguindo as melhores práticas do padrão BEP-20, com proteções rígidas ("hardcoded") para proteger os investidores:
+- **Endereço do Contrato:** `0x09fe4c3C8c82DD03aD8166B456d1f573EAb894F6`
+- **Status no BscScan:** ✅ Verificado (Bytecode e ABI correspondentes)
+- **Auditoria Pública:** [BscScan — Código do Contrato](https://bscscan.com/address/0x09fe4c3C8c82DD03aD8166B456d1f573EAb894F6#code)
 
-* **No Minting (Sem Impressão de Moedas):** O contrato **não possui** a função `mint()`. É tecnicamente impossível para o criador ou para qualquer outra pessoa gerar novos tokens. A oferta máxima está trancada para sempre.
-* **No Tax (Sem Taxas Ocultas):** Não existem funções para cobrar taxas (fees) sobre transferências, compras ou vendas. O contrato não desvia fundos das transações dos utilizadores.
-* **Initial Burn (Queima Inicial):** Imediatamente após a implementação, 2.000.000 RBD foram enviados para o endereço nulo (`0x000...000`), reduzindo a oferta permanentemente e provando o mecanismo de deflação.
-* **Possibilidade de Renúncia (Renounce Ownership):** O contrato possui a função `renounceOwnership()`. Isto permite ao criador abdicar do controlo do contrato a qualquer momento, tornando a $RBD um bem 100% gerido pela própria blockchain e pela comunidade.
+---
 
-## 3. Relato de Vulnerabilidades (Reporting a Vulnerability)
-Embora o contrato seja uma implementação direta e segura do padrão BEP-20, levamos a segurança muito a sério. 
+## 2. Recursos de Segurança do Código
+O contrato segue o padrão **BEP-20**, com regras fixas (*hardcoded*) e verificáveis on-chain:
 
-Se encontrar qualquer vulnerabilidade ou comportamento inesperado, por favor:
-1. **Não** explore a falha de forma maliciosa.
-2. Abra uma *Issue* neste repositório do GitHub descrevendo o problema, ou entre em contacto direto com o criador (Thomas A. Anderson) através dos canais oficiais da comunidade.
+- **Sem Emissão de Novos Tokens (No Minting):** O contrato não possui função `mint()`. É tecnicamente impossível criar novos tokens; a oferta máxima permanece fixa.
+- **Sem Taxas Ocultas (0% Tax):** Não existem taxas embutidas no código para compras, vendas ou transferências — o usuário paga apenas o gás padrão da rede BSC.
+- **Queima Inicial (Initial Burn):** Logo após o deploy, **2.000.000 RBD** foram enviados permanentemente ao endereço nulo (`0x000...000`), reduzindo a oferta circulante para **7.000.000 RBD**.
+- **Propriedade Renunciada (`renounceOwnership`):** O controle administrativo do contrato foi definitivamente renunciado, garantindo a imutabilidade das regras on-chain.
+- **Liquidez Queimada:** Os tokens de liquidez (LP) da pool inicial na PancakeSwap V2 foram queimados.
 
-## 4. Auditorias de Terceiros (Audits)
-A $RBD encoraja a comunidade e empresas de segurança independentes a realizarem auditorias ao nosso código-fonte aberto. Quaisquer relatórios de auditoria futuros serão publicados e linkados nesta secção.
+---
+
+## 3. Relato de Vulnerabilidades
+Embora o contrato seja uma implementação direta e enxuta do padrão BEP-20, tratamos a segurança com prioridade. Caso identifique qualquer comportamento inesperado ou possível vulnerabilidade:
+
+1. Não explore a falha de forma maliciosa.
+2. Abra uma **Issue** neste repositório do GitHub descrevendo o ocorrido, ou entre em contato diretamente com o fundador pelos canais oficiais abaixo:
+   - **Fundador:** Emerson Michel Coelho e Silva
+   - **E-mail Oficial:** rbdsuporte@gmail.com
+   - **LinkedIn:** [Emerson Michel Coelho e Silva](https://www.linkedin.com/in/emerson-silva-ba4888453/)
+   - **Canais Oficiais:** [Linktree REBELDE ($RBD)](https://linktr.ee/Rebelde.Rbd)
+
+---
+
+## 4. Auditorias de Terceiros
+A comunidade e empresas independentes de segurança são incentivadas a auditar o código-fonte aberto do contrato. Quaisquer relatórios futuros serão publicados e vinculados nesta seção.

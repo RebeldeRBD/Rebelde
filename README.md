@@ -38,7 +38,7 @@ A confiança da comunidade é a nossa base. O contrato inteligente da REBELDE fo
 ## 🔗 Links Oficiais
 - **BscScan (Contrato Verificado):** [Ver no BscScan](https://bscscan.com/address/0x09fe4c3C8c82DD03aD8166B456d1f573EAb894F6)
 - **Comprar na PancakeSwap:** [Negociar $RBD](https://pancakeswap.finance/swap?chain=bsc&chainOut=bsc&inputCurrency=BNB&outputCurrency=0x09fe4c3C8c82DD03aD8166B456d1f573EAb894F6&exactAmount=&exactField=INPUT)
-- **Whitepaper (PDF):** [Ver Whitepaper](https://github.com/RebeldeRBD/Rebelde/blob/main/Whitepaper%20Oficial%20REBELDE%20(RBD).pdf)
+- **Whitepaper (PDF):** [Ver Whitepaper](https://drive.google.com/file/d/1Y55ArO-t8e7Gm94tVzMsPfSDT-xYRY60/view?usp=sharing)
 - **Documentação Econômica:** [Ver Tokenomics](https://docs.google.com/document/d/1gidJuq_6D1LZ7_ssiXtpF19L_Ej2uIU6/edit?usp=sharing&ouid=107625754272508759845&rtpof=true&sd=true)
 - **Licença:** [Ver Licença](https://drive.google.com/file/d/1g88C44HuXEMdV-wRSHMLF14Biu8jF3ll/view?usp=sharing)
 - **LinkedIn (Fundador):** [Emerson Michel Coelho e Silva](https://www.linkedin.com/in/emerson-silva-ba4888453/)
